@@ -1,4 +1,11 @@
 # nano
+<img width="645" height="339" alt="image" src="https://github.com/user-attachments/assets/2fd45886-f2a2-4d31-8414-ad779d75c683" />
+
+- every linux have nano, if not install yet (very rare), usually in distroless docker image
+
+```zsh
+sudo apt-get install nano
+``` 
 
 # vim, neovim, lazyVim
 
@@ -16,9 +23,11 @@ sudo tar -C /opt -xzf nvim-linux-x86_64.tar.gz
 export PATH="$PATH:/opt/nvim-linux-x86_64/bin"
 ```
 
-## Install Lazyvim (https://www.lazyvim.org/installation)
-
+- Install Lazyvim (https://www.lazyvim.org/installation)
 - LazyVim require v10 above to install 
+
+<img width="1134" height="713" alt="image" src="https://github.com/user-attachments/assets/b0959d01-e93c-4348-add1-a5af86f5405f" />
+
 - Bug:
 ```bash
 Error detected while processing User Autocommands for "VeryLazy":
