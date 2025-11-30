@@ -3,9 +3,50 @@
 
 - every linux have nano, if not install yet (very rare), usually in distroless docker image
 
+## Install
+
 ```zsh
 sudo apt-get install nano
 ``` 
+
+## Command
+
+- Create new file without touch
+```zsh
+nano hehe.txt
+```
+
+-  Create a file name hihi.txt with some text
+```zsh
+echo "first line" > hihi.txt
+```
+
+- Append a text to end of file
+```zsh
+# Redirection operator
+echo "first line" >> hihi.txt
+```
+
+- Cut/Delete a line 
+
+```zsh
+Ctrl + K
+```
+
+- Copy, paste selected line
+
+```zsh
+Ctrl + 6 #Mark set
+Alt  + 6  #Copy selected
+Ctrl + U #Paste
+```
+
+- Moving a line
+
+```zsh
+Ctrl + K
+Ctrl + U
+```
 
 # vim, neovim, lazyVim
 
